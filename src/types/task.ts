@@ -14,4 +14,4 @@ export type CreateTaskRequest = Pick<
   "title" | "description" | "responsible"
 >;
 
-export type UpdatedTaskRequest = CreateTaskRequest;
+export type UpdateTaskRequest = CreateTaskRequest;

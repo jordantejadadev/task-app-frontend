@@ -10,7 +10,7 @@ import {
 import type {
   Task,
   CreateTaskRequest,
-  UpdatedTaskRequest,
+  UpdateTaskRequest,
   TaskStatus,
 } from "../types/task";
 
@@ -94,7 +94,7 @@ function useTasks() {
   }, []);
 
   const handleTaskUpdated = useCallback(
-    async (id: number, task: UpdatedTaskRequest): Promise<boolean> => {
+    async (id: number, task: UpdateTaskRequest): Promise<boolean> => {
       setMessage("");
       try {
         const updatedTask = await updateTask(id, task);
