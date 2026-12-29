@@ -71,7 +71,7 @@ function DashboardPage() {
       <div className="max-w-4xl mx-auto">
         <header className="flex justify-between items-center mb-8">
           <h1 className="text-3xl font-bold">
-            Bienvenido a TaskApp - Nueva versión
+            TaskApp - Formulario de edición
           </h1>
 
           <button
