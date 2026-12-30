@@ -74,3 +74,4 @@ export default defineConfig([
 Nueva funcionalidad: gestión de edición de tareas.
 
 ```
+Mejora: mensajes de carga y error del Dashboard.
