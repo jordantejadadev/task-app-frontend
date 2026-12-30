@@ -105,7 +105,7 @@ function DashboardPage() {
           <p className="text-gray-500">Cargando tareas...</p>
         ) : loadError ? (
           <p className="text-red-500">
-            No se pudieron cargar las tareas. Inténtalo nuevamente
+            No pudimos cargar tus tareas. Inténtalo nuevamente.
           </p>
         ) : (
           <>
