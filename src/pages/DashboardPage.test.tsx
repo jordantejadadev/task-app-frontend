@@ -336,7 +336,9 @@ describe("DashboardPage", () => {
 
     render(<DashboardPage />);
 
-    expect(screen.getByText("No hay tareas registradas")).toBeInTheDocument();
+    expect(
+      screen.getByText("Todavía no tienes tareas. ¡Crea tu primera tarea!"),
+    ).toBeInTheDocument();
     expect(
       screen.queryByText("No hay tareas coincidentes"),
     ).not.toBeInTheDocument();

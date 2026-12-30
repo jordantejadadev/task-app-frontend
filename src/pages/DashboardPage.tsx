@@ -136,7 +136,7 @@ function DashboardPage() {
               placeholder="Buscar por título o responsable..."
             />
             {tasks.length === 0 ? (
-              <p>No hay tareas registradas</p>
+              <p>Todavía no tienes tareas. ¡Crea tu primera tarea!</p>
             ) : filteredTasks.length === 0 ? (
               <p>No hay tareas coincidentes</p>
             ) : (
