@@ -75,3 +75,5 @@ Nueva funcionalidad: gestión de edición de tareas.
 
 ```
 Mejora: mensajes de carga y error del Dashboard.
+
+Trabajo compartido: mejora de funcionalidades del Dashboard.
